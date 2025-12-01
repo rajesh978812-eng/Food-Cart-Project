@@ -1,0 +1,22 @@
+.spinner-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+.spinner{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border-top: 4px solid #059669;
+    border-right:4px solid transparent ;
+    border-bottom:4px solid transparent ;
+    border-left:4px solid transparent ;
+    animation: spin 1s linear infinite ;
+}
+@keyframes spin {
+    to{
+        transform: rotate(360deg);
+    }
+}

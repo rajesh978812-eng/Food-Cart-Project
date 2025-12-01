@@ -1,0 +1,50 @@
+import React, { useEffect, useState } from "react";
+import { fetchCategories } from "./api/mealdb";
+
+function Home() {
+  const [categories, setcategories] = useState([]);
+  
+
+  useEffect(() => {
+    fetchCategories()
+      .then((res) => setcategories(res.data.categories))
+      .catch((err) => console.log(err));
+      
+  }, []);
+
+ 
+  return (
+    <div style={{ padding: "20px" }}>
+      <h1>Food Items</h1>
+
+      <a href="/cart">Go to Cart ({cart.length})</a>
+
+      <div style={{
+        display: "grid",
+        gridTemplateColumns: "repeat(3, 1fr)",
+        gap: "20px",
+        marginTop: "20px"
+      }}>
+        
+          <div>
+          {categories.map((cat) => (
+            <a key={cat.idCategory}>
+              <img src={cat.steCategoryThumb} alt="" />
+            </a>
+          ))}
+          </div>
+       
+      </div>
+    </div>
+  );
+}
+
+export default Home;
+
+import axios from "axios";
+const BASE ="https://www.themealdb.com/api/json/v1/1";
+
+export const fetchCategories = () => axios.get('${BASE}/categories.php');
+export const fetchMealsByCategory = (cat) => axios.get('${BASE}/filter.php?c=${cat}');
+export const fetchMealsById = (id) => axios.get('${BASE}/lookup.php?i=${id}');
+export const searchMeals = (query) => axios.get('${BASE}/search.php?s=${query}');

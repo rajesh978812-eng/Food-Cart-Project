@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Biryani",
+    "amt": 180,
+    "shop": "Spicy Treats",
+    "ftype": "Non-Veg",
+    "pic": "chicken biryani.jpg",
+    "latest": "yes"
+  },
+  {
+    "id": 2,
+    "name": "Paneer Butter Masala",
+    "amt": 150,
+    "shop": "Veggie Delight",
+    "ftype": "Veg",
+    "pic": "paneer butter masala.jpg",
+    "latest": "no"
+  },
+  {
+    "id": 3,
+    "name": "Masala Dosa",
+    "amt": 60,
+    "shop": "South Kitchen",
+    "ftype": "Veg",
+    "pic": "masala dosa.jpg",
+    "latest": "no"
+  },
+  {
+    "id": 4,
+    "name": "Grilled Sandwich",
+    "amt": 90,
+    "shop": "Snack Shack",
+    "ftype": "Veg",
+    "pic": "grilled Sandwish.jpg",
+    "latest": "no"
+  },
+  {
+    "id": 5,
+    "name": "Tandoori Chicken",
+    "amt": 220,
+    "shop": "BBQ House",
+    "ftype": "Non-Veg",
+    "pic": "tandoori chicken.jpg",
+    "latest": "yes"
+  },
+  {
+    "id": 6,
+    "name": "Veg Fried Rice",
+    "amt": 110,
+    "shop": "China Bowl",
+    "ftype": "Veg",
+    "pic": "veg fried rice.jpeg",
+    "latest": "no"
+  },
+  {
+    "id": 7,
+    "name": "Chicken Shawarma",
+    "amt": 130,
+    "shop": "Middle East Magic",
+    "ftype": "Non-Veg",
+    "pic": "chicken shawarma.jpg",
+    "latest": "yes"
+  },
+  {
+    "id": 8,
+    "name": "Gobi Manchurian",
+    "amt": 100,
+    "shop": "Spice Hub",
+    "ftype": "Veg",
+    "pic": "Gobi manchuriyan.jpg",
+    "latest": "no"
+  },
+  {
+    "id": 9,
+    "name": "Cheese Pizza",
+    "amt": 200,
+    "shop": "Pizza Palace",
+    "ftype": "Veg",
+    "pic": "cheese pizza.jpg",
+    "latest": "yes"
+  },
+  {
+    "id": 10,
+    "name": "Fish Curry",
+    "amt": 190,
+    "shop": "Coastal Flavors",
+    "ftype": "Non-Veg",
+    "pic": "fish curry.jpg",
+    "latest": "no"
+  }
+]
